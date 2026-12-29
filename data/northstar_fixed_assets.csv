@@ -1,0 +1,4 @@
+﻿asset_id,asset_name,cost,salvage,useful_life_yrs,method
+FA-01,Delivery Van Fleet,120000,15000,5,DDB
+FA-02,Warehouse Forklift,48000,6000,6,SL
+FA-03,POS Server Cluster,30000,0,3,SL
