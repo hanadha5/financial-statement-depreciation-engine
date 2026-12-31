@@ -13,3 +13,11 @@ python src/depreciation_engine.py
 ```
 
 *Disclaimer: All figures and company names are 100% synthetic for educational and portfolio demonstration.*
+
+## Visual Output & Verification (ACTG 1P01 Financial Accounting Engine (SL, DDB, UoP, Partial-Year & Disposal JEs))
+![Chart](depreciation_comparison.png)
+
+```bash
+pip install numpy scipy matplotlib pytest
+pytest -v
+```
